@@ -4,5 +4,6 @@ public class App {
         System.out.println("testing");
         Match matchTest = new Match(10000);
         matchTest.printMessage();
+        System.out.println("BUHHHHHH");
     }
 }
